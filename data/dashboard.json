@@ -1,0 +1,20 @@
+{
+  "employees": [
+    {
+      "email": "kvangessel4@gmail.com",
+      "name": "Employee 1",
+      "revenue": 1200,
+      "outreach": 25,
+      "sales": [
+        {
+          "amount": 500,
+          "date": "2026-03-03"
+        },
+        {
+          "amount": 700,
+          "date": "2026-03-05"
+        }
+      ]
+    }
+  ]
+}
